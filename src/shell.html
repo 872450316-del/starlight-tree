@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script type="application/json" id="tree-data">null</script>
+  GIFT_CONFIG
+  <meta name="theme-color" content="#091321">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="GIFT_WISH">
+  <meta name="application-version" content="GIFT_VERSION">
+  <meta property="og:title" content="GIFT_TITLE">
+  <meta property="og:description" content="GIFT_WISH">
+  <title>GIFT_TITLE</title>
+  <link rel="icon" href="data:,">
+  <style>GIFT_CSS</style>
+</head>
+<body>
+  <main id="stage" aria-label="拾取的星光为圣诞树染色，穿过树梢的烟花，展开的星河与落下的粉色爱心">
+    <canvas id="land" aria-hidden="true"></canvas>
+    <canvas id="photons" aria-hidden="true"></canvas>
+    <canvas id="air" aria-hidden="true"></canvas>
+    <p id="wish"></p>
+  </main>
+  <div id="player" role="group" aria-label="播放控制">
+    <button id="replay" type="button" aria-label="再看一次" title="再看一次">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4.5 10a8 8 0 1 1 .7 6"/></svg>
+    </button>
+    <button id="pause" type="button" aria-label="暂停" title="暂停">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path id="bars" d="M8 5v14M16 5v14"/><path id="play" d="M7 4l12 8-12 8Z"/></svg>
+    </button>
+    <button id="sound" type="button" aria-label="关闭音乐" aria-pressed="true" title="关闭音乐">
+      <span id="sound-tip" aria-live="polite" hidden></span>
+      <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </button>
+  </div>
+  <button id="read-letter" hidden></button>
+  <section id="note" role="dialog" aria-modal="true" aria-label="朋友的祝福" hidden>
+    <article><button id="dismiss" aria-label="收起祝福">×</button>
+      <p id="recipient"></p><img id="picture" alt="随树送来的照片" hidden>
+      <p id="message"></p><p id="signature"></p>
+    </article>
+  </section>
+  <p id="standby" role="status">正在点亮圣诞树…</p>
+
+  <!-- scene -->
+  <script>GIFT_SCRIPT</script>
+  <!-- GIFT_LICENSE -->
+</body>
+</html>
