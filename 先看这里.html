@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>先看这里 · 点亮属于你的圣诞树</title>
+  <link rel="icon" href="data:,">
+  <style>
+    @font-face{font-family:Wen;src:url('assets/tree-type/display.woff2') format('woff2');font-display:swap}
+    *{box-sizing:border-box}
+    body{margin:0;background:#071421;color:#f4f3ef;font:16px/1.8 system-ui,"PingFang SC",sans-serif}
+    main{max-width:1050px;margin:auto;padding:clamp(24px,6vw,80px) 6%}
+    h1,h2{font:normal clamp(30px,3.6vw,42px)/1.35 Wen,"Songti SC",serif;color:#fce4b8;margin:10px 0 18px}
+    h2{font-size:25px;margin-top:32px}
+    p,li{color:#c8d5dd;margin:0 0 12px}
+    strong,a{color:#ffe3ad}
+    header{display:grid;grid-template-columns:1fr 1.08fr;gap:32px;align-items:center}
+    img{display:block;width:100%;height:auto;border-radius:8px}
+    header img{border:1px solid #304355}
+    .small{color:#b1c2cd;letter-spacing:.14em;font-size:13px}
+    nav{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 12px}
+    nav a{border:1px solid #ceb586;display:inline-block;padding:8px 20px;border-radius:32px;text-decoration:none}
+    nav a:first-child{color:#112132;background:#f6dfb3}
+    nav a:hover,nav a:focus-visible{outline:2px solid #fff3d2;outline-offset:4px}
+    section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+    section p{margin:12px 0;font-size:15px}
+    section strong{display:block;margin-bottom:4px;font-weight:500;font-size:17px}
+    footer{border-top:1px solid #354456;margin-top:30px;padding-top:22px;font-size:14px}
+    code{color:#ffe6bc;overflow-wrap:anywhere}
+    @media(max-width:800px){header,section{grid-template-columns:1fr;gap:12px} header img{max-width:560px} h2{margin-top:24px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="small">STARLIGHT TREE　✧　快速上手</div>
+      <h1>点亮属于你的圣诞树</h1>
+      <p>摘几颗喜欢的星屑，把它们变成一棵树。朋友会看到你选的颜色一颗颗落下，最后读到你的祝福。</p>
+      <nav aria-label="开始">
+        <a href="./index.html">自己做一棵</a>
+        <a href="./gift/index.html">看朋友收到的效果</a>
+      </nav>
+      <div class="small">用鼠标或触屏就能玩，无需开启摄像头。</div>
+    </div>
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/tree.jpg">
+      <img src="docs/tree.webp" alt="选色、烟花、星河和成树的动态演示" width="640" height="360">
+    </picture>
+  </header>
+  <h2>第一次玩，跟着这三步</h2>
+  <section>
+    <div><img src="docs/choose.jpg" alt="树两侧的彩色星屑"><p><strong>01　选喜欢的颜色</strong>点树旁的星屑或把它拖到树上。可以多点几颗，再点「选好颜色」。</p></div>
+    <div><img src="docs/tree.jpg" alt="成树后右下角出现送给朋友"><p><strong>02　点亮树顶星</strong>挑一颗顶星，看它变成完整的树。点树展开星河，点夜空放烟花。</p></div>
+    <div><img src="docs/send.jpg" alt="分享面板里的预览和保存按钮"><p><strong>03　送给朋友</strong>点「送给朋友」，写祝福、看预览。支持录制时可以存视频，带照片就选「保存网页」。</p></div>
+  </section>
+  <footer>
+    <p><strong>想发网址？</strong>　本机地址只能自己打开。可以到<a href="https://872450316-del.github.io/starlight-tree/" target="_blank" rel="noopener noreferrer">公开制作页</a>重新做一棵，或按 <code>docs/guide.md</code> 部署自己的站点。在公开网页中不加照片即可尝试复制分享链接。网址里有祝福，请留意转发范围。</p>
+    <p><strong>想改源码？</strong>　用纯文本编辑器打开 <code>config.js</code>，改默认祝福、四个示例颜色和顶星，保存后点「看朋友收到的效果」。给特定朋友的名字和祝福请直接在制作页填写。</p>
+  </footer>
+</main>
+</body>
+</html>
